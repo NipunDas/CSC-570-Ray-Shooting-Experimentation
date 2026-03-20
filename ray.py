@@ -1,8 +1,9 @@
 from dataclasses import dataclass
+from point import Point
 
 @dataclass
 class Ray:
     # (x, y) coordinates of ray origin
-    origin: tuple[float, float]
-    # (dx, dy) representing ray direction
-    direction: tuple[float, float]
+    origin: Point
+    # float representing angle of ray in radians (counterclockwise from the positive x-axis)
+    direction: float
